@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+plotly
+sqlalchemy
+psycopg2-binary
+python-dotenv
+prefect>=2.13
+statsmodels
+prophet
+scikit-learn
+requests
+beautifulsoup4
+selectolax
